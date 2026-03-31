@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Educational Services</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* HEADER */
+.head{
+    background: linear-gradient(to right,#1e3c72,#2a5298);
+    padding:10px;
+    color:white;
+}
+.hin{
+    border: 2px solid  black;
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+}
+.hin1{
+    text-align:center;
+}
+
+/* NAVBAR */
+.navbar{
+     border: 2px solid brown;
+    display:flex;
+    justify-content:space-around;
+      background: linear-gradient(to right,#1e3c72,#2a5298);
+    padding:15px;
+}
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+.navbar a:hover{
+    color:yellow;
+}
+
+/* CAROUSEL */
+.carousel img{
+     border: 2px solid  black;
+    height:450px;
+    object-fit:cover;
+}
+.carousel-caption{
+    background:rgba(0,0,0,0.5);
+    border-radius:10px;
+}
+.carousel-item img {
+    height: 300px;   /* You can change: 400px / 450px / 500px */
+    object-fit: cover;
+}
+
+/* MAIN */
+.innerma{
+    display:flex;
+    flex-wrap:wrap;
+}
+.left{
+    border: 2px solid  black;
+    width:70%;
+    padding:10px;
+     background: linear-gradient(to right,#1e3c72,#2a5298);
+     color: white;
+}
+.right{
+     background: linear-gradient(to right,#1e3c72,#2a5298);
+    width:30%;
+    padding:10px;
+     background: linear-gradient(to right,#1e3c72,#2a5298);
+     color: white;
+}
+
+/* FORM */
+input{
+    width:95%;
+}
+
+/* CARDS */
+.outercard{
+    color: blanchedalmond;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:start ;
+     background: linear-gradient(to right,#1697cf,#a30868);
+}
+.outercard div{
+    width:25%;
+    padding:20px;
+}
+.video {
+    display: flex;
+    background-color: black;
+}
+
+/* FOOTER */
+.outlast{
+    display:flex;
+    flex-wrap:wrap;
+    color: white;
+    background: linear-gradient(to right,#1e3c72,#2a5298);e;
+}
+.last,.last1,.last2{
+    width:33%;
+    text-align:center;
+    padding:20px;
+    color:white;
+}
+.copy{
+    text-align:center;
+    background: linear-gradient(to right,#1e3c72,#2a5298);
+   color:white;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .left,.right{width:100%;}
+    .outercard div{width:50%;}
+    .navbar{flex-direction:column;}
+    .last,.last1,.last2{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="head">
+  <span>📞 +91 6300264376</span> 
+  <a href="www.facebook.com"> 
+    <img src="social_13051733.png " width="30px" height="20px" class="img-fluid"> </a> 
+    <a href="https://www.watsap.com"> <img src="whatsapp_3992601.png" width="30px" height="20px" class="img-fluid"> </a>
+     <a href="https://www.instagaram.com"> <img src="instagram_2111463.png" width="30px" height="20px" class="img-fluid"> </a>
+     </div>
+    <div class="hin">
+    </div>
+    <div class="hin1">
+        <img src="sai-baba.png" width="80">
+        <h1>Sree Sai Educational Services</h1>
+        <p>Dare To Dream</p>
+    </div>
+
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <a href="Home.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Course.html">Courses</a>
+    <a href="Colleges.html">Colleges</a>
+    <a href="Contact.html">Contact</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_1D7tLsQZB_Dk7E7xt35A2w4HkX2BWXdiXo-1_dLG4_XUFQ/viewform?usp=publish-editor">Register</a>
+</div>
+
+<!-- CAROUSEL -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+</div>
+
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="ph2.jpg" class="d-block w-100">
+<div class="carousel-caption"><h2>Best College Guidance</h2></div>
+</div>
+
+<div class="carousel-item">
+<img src="ph1.jpg" class="d-block w-100">
+<div class="carousel-caption"><h2>Achieve Your Dreams</h2></div>
+</div>
+
+<div class="carousel-item">
+<img src="ph3.jpg" class="d-block w-100">
+<div class="carousel-caption"><h2>Bright Future Starts Here</h2></div>
+</div>
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+<!-- MAIN -->
+<div class="innerma">
+<div class="left">
+<h2>Welcome</h2>
+<p>We guide students for best colleges and admissions,We support admissions for B.Tech, Diploma, M.Tech, MBA and more.This is the best consultancy for getting your goal in the college and best choice for engineering counselling seats in the Emcet,polcet etc. we have all best autonomous colleges for poor students with low fee structure The Sai Educational services is the one of the best consultancy field for choosing best autonomous colleges in the Andhra Pradesh and believing office for good quality eductional to students.we have provide lot of best colleges to joining admission in the college. The students provides lot of details about colleges and take care on your educational career, who are eligibility for entering into b.tech,diploma,M.tech,MCA etc.we are also responsibility for joining who are not qualified in entrance exams taking under the control of management quota. our colleges have all india ranks inthe nirf certification</p>
+</div>
+
+<div class="right">
+    <h6 style="color: violet"> Choose Best College Get Best Results!</h6> <h6 style="color:rgb(224, 18, 18);">No one can Wait.........</h6> <table border="1" width="100%"></table>
+<form action=".." method="post">
+    <tr>
+                        <th colspan="2"> REGISTER NOW</th>
+                    </tr>
+                    <tr>
+    
+                       <td> <input type="text" placeholder="Name" name="name" width="100%" required="required"></td>
+                    </tr>
+                    <tr>
+            
+                        <td><input type="text" placeholder="HallticketNo" name="HallticketNo" required="required"></td>
+                    </tr>
+                    <tr>
+                       
+                        <td><input type="text" placeholder="Rank" name="rank" required="required"></td>
+                    </tr>
+                    <tr>
+        
+                        <td><input type="text" placeholder="Qualified exam" name="Qualified exam" required="required"></td>
+                    </tr>
+                    <tr>
+                
+                        <td><input type="text" pattern="^(?:\+91|0)?[6789]\d{9}$" title="mobile number" placeholder="contact1" required="required"></td>
+         
+                    </tr>
+                    <tr>
+                       
+                        <td><input type="text" pattern="^(?:\+91|0)?[6789]\d{9}$" title="mobile number" placeholder="contact2" required="required"></td>
+         
+                    </tr>
+                
+                    <tr>
+                        <td colspan="2" align="center"><input type="submit" style="background-color: rgb(14, 174, 248);"></td>
+                    </tr>
+                  </table>
+
+</form>
+</div>
+</div>
+
+<!-- CARDS -->
+<div class="outercard">
+<div><h3>B.Tech</h3>
+    <ol>
+    <span style="color: rgb(232, 214, 18);">Key Features of B.tech :</span>
+     <li> Focus: Engineering and technology.</li>
+     <li>Duration: Four years. </li>
+     <li> Eligibility: Typically requires completion of 12th grade with subjects like physics, chemistry, and mathematics, and may require passing entrance exams like JEE</li>
+     <li> Specializations: Offered in various fields like Computer Science, Civil, Mechanical, Electronics, and Information Technology</li>
+     <li>Career prospects: Prepares students for careers in various engineering and technology sectors.</li>
+    </ol>
+</div>
+<div><h3>Diploma</h3>
+    <ol>
+    <span style="color: rgb(236, 236, 20);">  key Features of Diploma :</span>
+     <li> Duration: Diplomas are generally shorter than degrees. </li>
+     <li>Duration: 3 years. </li>
+
+    <li>   Focus: Diplomas often emphasize practical skills and knowledge, while degrees provide a more broad and theoretical education. </li>
+    <li> Career paths: Diplomas can lead to direct employment, while degrees may be a prerequisite for certain careers or higher education. </li>
+     </ol>
+</div>
+<div><h3>M.Tech</h3>
+<ol>
+<span style="color: rgb(224, 206, 7);">key Features of M.Tech:</span>
+<li> Focus: Advanced technical knowledge and research within specific engineering fields. </li>
+<li> Duration:
+ Typically a two-year program. 
+</li>
+<li>Specializations:
+Wide range of specializations, including Computer Science, Electrical Engineering, Mechanical Engineering, Civil Engineering, and more. </li>
+<li> Admission:
+             Typically requires a B.Tech or B.E. degree and may involve entrance exams like GATE</li>
+             </ol>
+</div>
+<div><h3>MBA</h3>
+     <ol>
+                                  <span style="color: rgb(198, 219, 9);">  key Features of MBA:</span>
+                                    <li> Focus on business administration:
+                                        MBA programs cover a wide range of business disciplines, including finance, marketing, operations, human resources, and strategic management. </li>
+                                    <li>Leadership development:
+                                        MBA programs aim to develop and strengthen leadership and managerial skills. </li>
+                                        <li> Career advancement:
+                                            An MBA can lead to higher salaries, better job opportunities, and expanded professional networks. </li>
+                                            <li> Specializations:
+                                                Many MBA programs offer specializations in areas like accounting, finance, marketing, or international business. </li>
+            
+                                            </ol>
+</div>
+</div>
+<div class="video">
+    <video controls="controls" width="100%" height="500px">
+        <source src="college.mp4" type="video/mp4">
+    </video>
+</div>
+
+<!-- FOOTER -->
+<div class="outlast">
+<div class="last"><p>📞 24/7 Support</p>
+<br>6300264376, 6309596084
+</div>
+<div class="last1"><p>Follow Us
+    <img src="phone.png" width="30px">
+                    <img src="email.png" width="30px">
+                    <img src="watsaplogo.png" width="50px">
+                    talariindrasena@gmail.com
+                
+</p></div>
+<div class="last2"><p>ADDRESS<br>
+                        Tadipatri,
+                        jc complex,CB Road,<br>
+                        Anantapur
+                         A.p</p></div>
+</div>
+
+<div class="copy">
+<p>© 2025 All Rights Reserved</p>
+</div>
+<!-- Bootstrap JS (IMPORTANT) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

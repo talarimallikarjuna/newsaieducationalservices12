@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Educational Services</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    background: linear-gradient(to right,#1e3c72,#2a5298);
+    color:white;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:20px;
+    background: linear-gradient(to right,#ff7e5f,#feb47b);
+}
+header img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+header h1{
+    margin:10px 0;
+    font-size:35px;
+}
+
+/* MENU */
+.menu{
+    text-align:center;
+    padding:10px;
+    background:black;
+    font-size:20px;
+    letter-spacing:2px;
+}
+
+/* FORM */
+aside{
+    float:right;
+    margin:20px;
+}
+form{
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:15px;
+    width:280px;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+    animation: fadeIn 1s;
+}
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    border:1px solid gray;
+}
+
+/* BUTTON */
+.btn{
+    background: linear-gradient(to right,orange,red);
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:20px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 10px red;
+}
+
+/* MAIN */
+main{
+    padding:20px;
+}
+
+/* SECTIONS */
+section{
+    margin-bottom:20px;
+}
+
+/* COLLEGES */
+.colleges{
+    text-align:center;
+    padding:20px;
+}
+.colleges img{
+    width:200px;
+    margin:10px;
+    border-radius:10px;
+    transition:0.3s;
+}
+.colleges img:hover{
+    transform:scale(1.1);
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    padding:10px;
+    background:black;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    aside{
+        float:none;
+        display:flex;
+        justify-content:center;
+    }
+    form{
+        width:90%;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <img src="header.png" alt="header">
+    <h1>Choose Best Colleges</h1>
+    <p>🎓 Counselling Seat | 💼 Management Seat</p>
+</header>
+
+<!-- MENU -->
+<div class="menu">
+    B.TECH | DIPLOMA | M.TECH | MBA | MCA
+</div>
+
+<!-- FORM -->
+<aside>
+<form action="serveraddress">
+<h2>Know More</h2>
+
+<input type="text" placeholder="Name" required>
+<input type="email" placeholder="Email" required>
+<input type="text" placeholder="Mobile" required>
+<input type="text" placeholder="City">
+
+<select>
+<option>B.Tech</option>
+<option>Diploma</option>
+<option>M.Tech</option>
+<option>MBA</option>
+<option>MCA</option>
+</select>
+
+<p>
+<input type="checkbox"> Management Seat<br>
+<input type="checkbox"> Counselling Seat
+</p>
+
+<button class="btn">Enroll</button>
+</form>
+</aside>
+
+<!-- MAIN -->
+<main>
+<section>
+<h2>SAI - Best Educational Services</h2>
+<p>Our Experience Your Winning Edge.</p>
+</section>
+
+<section>
+<h2>About Sai Educational Services</h2>
+<p>
+We help students choose the best colleges with expert guidance,
+practical support, and career-focused counseling.
+</p>
+</section>
+
+<section>
+<h2>Our Teaching Approach</h2>
+<ul>
+<li>Theory</li>
+<li>Projects</li>
+<li>Assignments</li>
+<li>Certification</li>
+<li>Resume Preparation</li>
+<li>Interview Support</li>
+</ul>
+</section>
+</main>
+
+<!-- COLLEGES -->
+<div class="colleges">
+<h2>Our Trending Colleges</h2>
+<img src="svpectlogo1.png">
+<img src="newtonslogo.jpg">
+<img src="svkpLogo-150x1501.jpg">
+<img src="svcetlogo1.png">
+</div>
+
+<!-- BACK BUTTON -->
+<div style="text-align:center;">
+<a href="index.html">
+<button class="btn">GO BACK</button>
+</a>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+<p>© 2025 Sai Educational Services</p>
+</div>
+
+</body>
+</html>
+
